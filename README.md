@@ -1,13 +1,13 @@
-# Duodev � Roadmap Full Stack 2027
+# Duodev - Roadmap Full Stack 2027
 
-Aplica��o web local para acompanhar uma jornada de aprendizado Full Stack. O mapa, progresso, miss�es e recompensas s�o armazenados no navegador; n�o h� login, backend nem sincroniza��o em nuvem.
+Aplicação web local para acompanhar uma jornada de aprendizado Full Stack. O mapa, progresso, missães e recompensas são armazenados no navegador; não ha login, backend nem sincronização em nuvem.
 
 ## Requisitos
 
 - Node.js 22.5 ou superior
 - npm
 
-## Instala��o e execu��o
+## Instalação e execução
 
 ```powershell
 cd C:\Codex\Duodev
@@ -15,29 +15,29 @@ npm install
 npm run dev
 ```
 
-Abra o endere�o local exibido pelo Vite. Para gerar a vers�o de produ��o:
+Abra o endereço local exibido pelo Vite. Para gerar a versão de produção:
 
 ```powershell
 npm run build
 npm run preview
 ```
 
-## Recursos inclu�dos
+## Recursos incluidos
 
-- Mapa desktop interativo com zoom, pan e centraliza��o; n�s n�o podem ser arrastados.
+- Mapa desktop interativo com zoom, pan e centralização; nós não podem ser arrastados.
 - Lista vertical independente em telas pequenas.
-- Sete etapas com tarefas, t�picos, estimativa, bloqueios e progress�o calculada.
-- Trilhas Front-end e Back-end independentes ap�s Fundamentos; Integra��o exige as duas.
-- XP sem duplica��o, n�veis a cada 300 XP, conquistas e miss�es locais.
+- Sete etapas com tarefas, tópicos, estimativa, bloqueios e progressão calculada.
+- Trilhas Front-end e Back-end independentes após Fundamentos; Integração exige as duas.
+- XP sem duplicação, níveis a cada 300 XP, conquistas e missães locais.
 - Progresso persistido automaticamente no `localStorage`, com `schemaVersion`.
-- Exporta��o e importa��o JSON com valida��o b�sica; reset com confirma��o.
-- Navega��o por teclado, foco vis�vel e suporte a `prefers-reduced-motion`.
+- Exportação e importação JSON com validação básica; reset com confirmação.
+- Navegação por teclado, foco visível e suporte a `prefers-reduced-motion`.
 
-## Dados e limita��es
+## Dados e limitações
 
-A conclus�o � mantida ao desmarcar uma tarefa, mas XP concedido n�o � retirado; isso evita perda de recompensa j� recebida. O percentual geral acompanha os quatro n�s base da jornada (Fundamentos, Front-end, Back-end e Integra��o). Conquistas e sequ�ncia di�ria s�o locais; a sequ�ncia n�o afeta desbloqueios. Os materiais s�o descritos por t�pico e n�o incluem links externos no MVP.
+A conclusão é mantida ao desmarcar uma tarefa, mas XP concedido não á retirado; isso evita perda de recompensa já recebida. O percentual geral acompanha os quatro nós base da jornada (Fundamentos, Front-end, Back-end e Integração). Conquistas e sequancia diária são locais; a sequancia não afeta desbloqueios. Os materiais são descritos por tópico e não incluem links externos no MVP.
 
-O backup JSON exporta o estado do usu�rio. A valida��o rejeita vers�es incompat�veis e identificadores desconhecidos. O armazenamento � espec�fico do navegador e da origem usada para abrir a aplica��o.
+O backup JSON exporta o estado do usuário. A validao rejeita versães incompatíveis e identificadores desconhecidos. O armazenamento é específico do navegador e da origem usada para abrir a aplicação.
 
 ## Tecnologias
 
